@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BlackBerry_App_Descriptor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="BlackBerry_App_Descriptor.xsd">
+  <General Title="莓天气" Version="1.0.0" Vendor="MeteoBerry" Description="基于 Open-Meteo 的黑莓 9900 中文天气应用：实时天气、未来 7 天预报、城市搜索与离线缓存。" />
+  <Icon CanonicalFileName="res/img/icon.png" />
+  <Application IsAutostartup="false" MainMIDletName="" />
+  <Compile ConvertImages="false" CompressResources="false" />
+  <Packaging OutputFileName="MeteoWeather" GenerateALXFile="true" />
+</BlackBerry_App_Descriptor>

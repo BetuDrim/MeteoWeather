@@ -1,0 +1,16 @@
+MIDlet-Name: MeteoWeather
+MIDlet-Version: 1.0.0
+MIDlet-Vendor: MeteoBerry
+MIDlet-Jar-URL: MeteoWeather.jar
+MIDlet-Jar-Size: 96442
+MicroEdition-Profile: MIDP-2.0
+MicroEdition-Configuration: CLDC-1.1
+MIDlet-1: 莓天气,img/icon.png,
+RIM-MIDlet-Flags-1: 1
+Manifest-Version: 1.0
+RIM-COD-URL: MeteoWeather.cod
+RIM-COD-Size: 56640
+RIM-COD-Creation-Time: 1798441455
+RIM-COD-Module-Name: MeteoWeather
+RIM-COD-Module-Dependencies: net_rim_cldc
+RIM-COD-SHA1: 3e 21 7a f1 7d c8 93 af fe 5e a2 d5 87 e5 c4 42 07 15 5c a7

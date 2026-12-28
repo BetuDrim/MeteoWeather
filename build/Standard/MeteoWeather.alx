@@ -1,0 +1,13 @@
+<loader version="1.0">
+	<application id="MeteoWeather">
+		<name>莓天气</name>
+		<description>基于 Open-Meteo 的黑莓 9900 中文天气应用：实时天气、未来 7 天预报、城市搜索与离线缓存。</description>
+		<version>1.0.0</version>
+		<vendor>MeteoBerry</vendor>
+		<copyright>Copyright (c) 2026 MeteoBerry</copyright>
+		<fileset Java="1.55" _blackberryVersion="[7.1.0)">
+			<directory>7.1.0</directory>
+			<files>MeteoWeather.cod</files>
+		</fileset>
+	</application>
+</loader>
