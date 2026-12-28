@@ -1,5 +1,7 @@
 # 莓天气 MeteoWeather
 
+[简体中文](README.md) | [English](README.en.md)
+
 面向 BlackBerry OS 7.1（Bold 9900，640×480）的天气应用，数据来自 [Open-Meteo](https://open-meteo.com/)，无需 API Key。
 
 ## 功能
