@@ -32,3 +32,7 @@ docs/                         Ready-to-deploy OTA page and Web install files
 ## Data Source
 
 Weather and geocoding data are provided by Open-Meteo.
+
+## License
+
+Released under the [MIT License](LICENSE).

@@ -32,3 +32,7 @@ docs/                         可直接部署的 OTA 下载页面与 Web 安装�
 ## 数据来源
 
 天气与地理编码数据由 Open-Meteo 提供。
+
+## 开源协议
+
+本项目采用 [MIT License](LICENSE) 开源。
